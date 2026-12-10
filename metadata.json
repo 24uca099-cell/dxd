@@ -1,0 +1,6 @@
+{
+  "name": "Car Racing",
+  "description": "High-octane futuristic supercar racing showcase, interactive arcade racing game, live car customizer, tracks, leaderboard, and gallery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
